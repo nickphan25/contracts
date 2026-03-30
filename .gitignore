@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer output
+installer_output/
+contracts_output/
+
+# Temp files
+*.tmp
+*.bak
+~$*.docx
+
+# Development scripts (keep test scripts, exclude debug/temp)
+scripts/anonymize.py
+scripts/debug_*.py
+scripts/fix_*.py
+scripts/inspect_*.py
+scripts/quick_inspect.py
+scripts/scan_context.py
+
+# Utility scripts used during anonymization
+replace_script.py
+print_comments.py
+
+# Local data
+data/benchmark_report.json
+
+# Tesseract binaries (users install separately)
+resources/tesseract/
+
+# Redist
+redist/
+
+# Test output
+scripts/test_output*.txt
