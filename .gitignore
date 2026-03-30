@@ -33,15 +33,7 @@ contracts_output/
 # Temp files
 *.tmp
 *.bak
-~$*.docx
 
-# Development scripts (keep test scripts, exclude debug/temp)
-scripts/anonymize.py
-scripts/debug_*.py
-scripts/fix_*.py
-scripts/inspect_*.py
-scripts/quick_inspect.py
-scripts/scan_context.py
 
 # Utility scripts used during anonymization
 replace_script.py
